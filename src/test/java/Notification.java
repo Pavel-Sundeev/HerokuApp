@@ -42,4 +42,5 @@ public class Notification {
     public void closeBrowser(){
         driver.quit();
     }
+
 }

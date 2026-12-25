@@ -62,4 +62,5 @@ public class WorkWithActions {
     public void closeBrowser(){
         driver.quit();
     }
+
 }

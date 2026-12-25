@@ -55,4 +55,5 @@ public class CheckBoxes {
     public void closeBrowser(){
         driver.quit();
     }
+
 }
