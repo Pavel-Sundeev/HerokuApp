@@ -69,4 +69,5 @@ public class Inputs {
     public void closeBrowser(){
         driver.quit();
     }
+
 }

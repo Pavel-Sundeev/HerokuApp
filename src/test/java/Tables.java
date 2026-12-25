@@ -74,4 +74,5 @@ public class Tables {
     public void closeBrowser(){
         driver.quit();
     }
+
 }

@@ -57,6 +57,6 @@ public class WorkWithElements {
 
     @AfterMethod
     public void closeBrowser(){
-        //driver.quit();
+        driver.quit();
     }
 }

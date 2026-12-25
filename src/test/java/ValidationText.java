@@ -52,8 +52,7 @@ public class ValidationText {
         }
         softAssert.assertAll();
     }
-    //*[@id="table1"]/tbody/tr[1]/td[1]   //*[@id="table1"]/tbody/tr[1]/td[2]
-    ////*[@id="table1"]/tbody/tr[2]/td[1]
+
     @AfterMethod
     public void closeBrowser(){
         driver.quit();
